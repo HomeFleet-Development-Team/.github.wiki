@@ -1,6 +1,4 @@
-# Ship Import and Preparation Guide
-
-## 1. Initial Blender Project Setup
+# Initial Blender Project Setup
 
 1. **Delete Default Scene Objects**: Remove all existing objects from the default Blender scene.
 2. **Create Collections**: 
@@ -14,7 +12,7 @@
 4. **Save Blender Project**: 
    - Save the project as `<Ship>.blend` in the root directory of the ship.
 
-## 2. Mesh Preparation for Substance Painter
+# Mesh Preparation for Substance Painter
 
 1. **Separate Mesh Components**: 
    - Switch to **Modeling** mode and press `A` to select the entire mesh.
@@ -30,7 +28,7 @@
    - Export as `SP_STRIPPED_<Ship>.fbx` in the ship root folder.
    - Only select the `SHIP SP EXPORT` collection for export.
 
-## 3. UE Export Collection Configuration
+# UE Export Collection Configuration
 
 1. **Rename and Copy**: 
    - Rename `SHIP SP EXPORT` as `SP EXPORT`.
@@ -46,7 +44,7 @@
 4. **Apply Transforms**:
    - Select the mesh, press `CTRL+A`, and choose **Apply All Transforms**.
 
-## 4. Engine and Weapon Removal
+# Engine and Weapon Removal
 
 1. **Remove Weapons**:
    - In **Modeling**, press `A` to select the full mesh.
@@ -63,13 +61,13 @@
 
 4. **Uncheck the "ENGINES" Collection**.
 
-## 5. Isolate RCS Components
+# Isolate RCS Components
 
 1. **Create "VJets" Collection**: Isolate RCS thrusters in a new `VJets` collection.
 2. **Export VJets**: Export as a Houdini Point Cloud if applicable.
 3. **Uncheck "VJets" Collection**.
 
-## 6. Texture Preparation in Substance Painter
+# Texture Preparation in Substance Painter
 
 1. **Configure Hardware Settings**:
    - Go to **Edit > Settings** and ensure **IRAY Hardware** and **Hardware Acceleration** are unchecked.
@@ -82,7 +80,7 @@
 4. **Set Texture Resolution**:
    - Adjust resolution in the **Texture Set List** on the top-right for the specific class/size of the ship.
 
-## 7. Mask and Texture Export
+# Mask and Texture Export
 
 1. **Backup White Paint Texture Mask**:
    - Right-click the "PAINT MARKINGS-WHITE" layer mask and select **Export Mask as File**.
@@ -98,13 +96,13 @@
    - Use the **HF Template** for export.
    - Confirm `.tga` as the file type and start the export.
 
-## 8. Texture Packing Tool
+# Texture Packing Tool
 
 1. **Convert Textures**:
    - Open the Texture Packing Tool.
    - Select the parent folder (e.g., `ASSETS/<Ship>`) and start the conversion process.
 
-## 9. UV Mapping and Final Mesh Export
+# UV Mapping and Final Mesh Export
 
 1. **Create Additional UV Layers**:
    - Select the mesh, open **Properties**, type "UV", and add two additional UV layers.
