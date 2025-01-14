@@ -113,5 +113,5 @@
 3. **Final Export**:
    - Export as `SM_UNSC_<Ship>.fbx` in the `BAKED` folder with **Apply Transforms** checked.
    - Ensure only the `SHIP UE EXPORT` collection is selected.
-   - In the Geometry tab, change smoothing to **Face** to export smoothing groups correctly.
+   - In the Geometry tab, change smoothing to **EDGE** to export smoothing groups correctly.
 4. **Save Blender Project**: Save the `.blend` file with the completed setup.
