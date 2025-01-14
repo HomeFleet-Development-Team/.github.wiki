@@ -38,9 +38,7 @@
 3. **Transform Adjustments**:
    - Set transform to `(0, 0, 0)`.
    - Scale up by a factor of 5:
-     - Select the UE Export Mesh, press `S`, type `5`, and press **Enter**.
-   - Rotate along Z-axis by 90°:
-     - Select the UE Export Mesh, press `R`, then `Z`, type `90`, and press **Enter**.
+     - Select the UE Export Mesh, press `S`, type `5.25`, and press **Enter**.
 4. **Apply Transforms**:
    - Select the mesh, press `CTRL+A`, and choose **Apply All Transforms**.
 
